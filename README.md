@@ -1,4 +1,4 @@
-<img src="subject-file.svg" width="100%" alt="Subject file MP-01. Mann Patel: creative and strategy, idea to live. On GitHub since October 2024.">
+<img src="dossier.svg" width="100%" alt="Subject file MP-01. Mann Patel: creative strategist, idea to live. On GitHub since October 2024.">
 
 <img src="whoami.svg" width="100%" alt="Creative mind, business head. I ask who needs it and who pays, then I design it and make it real.">
 
