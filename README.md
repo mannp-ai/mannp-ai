@@ -1,6 +1,6 @@
-<img src="banner.svg" width="100%" alt="Subject file MP-01. Mann Patel: design and code, idea to live. On GitHub since October 2024.">
+<img src="banner.svg?v=3" width="100%" alt="Subject file MP-01. Mann Patel: creative and strategy, idea to live. On GitHub since October 2024.">
 
-<img src="terminal.svg" width="100%" alt="A creative who executes. I find the angle, design it, build it and put it live.">
+<img src="terminal.svg?v=3" width="100%" alt="Creative mind, business head. I ask who needs it and who pays, then I design it and make it real.">
 
 <img src="h-work.svg" width="100%" alt="Things I've made">
 
