@@ -1,30 +1,20 @@
-<img src="banner.svg" alt="Mann Patel. I build web products that make hard things simple." width="100%">
+<img src="banner.svg" width="100%" alt="Subject file MP-01. Mann Patel: design and code. Building ClearPath. On GitHub since October 2024.">
 
-## Now building
+<img src="terminal.svg" width="100%" alt="I design it, build it and ship it. Currently ClearPath, a student loan planner for students in India.">
 
-**[ClearPath](https://www.clearpath.cv)**: a student loan planner and free lessons for students in India. EMI calculator with moratorium interest, repayment plans, payments and an admin CMS. Built with [@DivyarajVihol](https://github.com/DivyarajVihol).
+<img src="h-work.svg" width="100%" alt="Things I've made">
 
-`Next.js` `TypeScript` `Express` `MongoDB` · [Code](https://github.com/mannp-ai/ClearPath)
+<p>
+<a href="https://www.clearpath.cv"><img src="p-clearpath.svg" width="49%" alt="ClearPath: student loan planner and free lessons for India. Built with DivyarajVihol."></a>
+<a href="https://github.com/mannp-ai/afield"><img src="p-afield.svg" width="49%" alt="Afield: turns a journey into a small adventure."></a>
+<a href="https://github.com/mannp-ai/onyx-intelligence"><img src="p-onyx.svg" width="49%" alt="ONYX: stock research with explainable scores."></a>
+<a href="https://github.com/mannp-ai/PolicyPilot"><img src="p-policy.svg" width="49%" alt="PolicyPilot: helps people find government schemes."></a>
+</p>
 
-## Other work
+<p align="center">ClearPath is built with <a href="https://github.com/DivyarajVihol">@DivyarajVihol</a> · <a href="https://github.com/mannp-ai/ClearPath">code</a> · also: <a href="https://github.com/mannp-ai/even">Pact</a>, a local-first expense tracker</p>
 
-| Project | What it does |
-|---|---|
-| [Afield](https://github.com/mannp-ai/afield) | Turns an ordinary journey into a small adventure. No account, no tracking. |
-| [ONYX](https://github.com/mannp-ai/onyx-intelligence) | Investment research for US and Indian stocks, with explainable scores. |
-| [PolicyPilot](https://github.com/mannp-ai/PolicyPilot) | Helps rural citizens find government schemes using generative AI. |
-| [Pact](https://github.com/mannp-ai/even) | Local-first expense tracker and group bill splitting. |
+<img src="h-tools.svg" width="100%" alt="Toolbox">
 
-## Tools I use
+<img src="toolbox.svg" width="100%" alt="TypeScript, React, Next.js, Node.js, Python, MongoDB, Tailwind, Express">
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
-## Say hello
-
-Have an idea or a role in mind? [Send a message](https://www.clearpath.cv/contact).
+<a href="https://www.clearpath.cv/contact"><img src="footer.svg" width="100%" alt="Say hello"></a>
